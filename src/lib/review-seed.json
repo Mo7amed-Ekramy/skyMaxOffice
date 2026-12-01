@@ -1,0 +1,423 @@
+{
+ "user": null,
+ "users": [
+  {
+   "id": "ahmed",
+   "name": "Ahmed Hassan",
+   "role": "EMPLOYEE",
+   "areaId": "area-1",
+   "active": true,
+   "mustChangePin": false
+  },
+  {
+   "id": "mariam",
+   "name": "Mariam Ali",
+   "role": "EMPLOYEE",
+   "areaId": "area-2",
+   "active": true,
+   "mustChangePin": false
+  },
+  {
+   "id": "admin",
+   "name": "Office Admin",
+   "role": "ADMIN",
+   "areaId": "area-1",
+   "active": true,
+   "mustChangePin": false
+  },
+  {
+   "id": "sami",
+   "name": "Sami",
+   "role": "RUNNER",
+   "areaId": "area-1",
+   "active": true,
+   "mustChangePin": false
+  },
+  {
+   "id": "sara",
+   "name": "Sara",
+   "role": "RUNNER",
+   "areaId": "area-1",
+   "active": true,
+   "mustChangePin": false
+  }
+ ],
+ "areas": [
+  {
+   "id": "area-3",
+   "nameEn": "Meeting room",
+   "nameAr": "غرفة الاجتماعات",
+   "floor": 1
+  },
+  {
+   "id": "area-1",
+   "nameEn": "Office 201",
+   "nameAr": "مكتب ٢٠١",
+   "floor": 2
+  },
+  {
+   "id": "area-2",
+   "nameEn": "Office 202",
+   "nameAr": "مكتب ٢٠٢",
+   "floor": 2
+  }
+ ],
+ "menu": [
+  {
+   "id": "turkish",
+   "nameEn": "Turkish coffee",
+   "nameAr": "قهوة تركي",
+   "category": "HOT",
+   "icon": "turkish",
+   "available": true,
+   "options": {
+    "sugar": [
+     "sada",
+     "reeha",
+     "mazboot",
+     "zeyada"
+    ],
+    "temperature": [
+     "hot"
+    ]
+   }
+  },
+  {
+   "id": "coffee",
+   "nameEn": "Coffee",
+   "nameAr": "قهوة",
+   "category": "HOT",
+   "icon": "coffee",
+   "available": true,
+   "options": {
+    "sugar": [
+     "sada",
+     "reeha",
+     "mazboot",
+     "zeyada"
+    ],
+    "milk": [
+     "none",
+     "normal",
+     "extra"
+    ],
+    "temperature": [
+     "hot"
+    ]
+   }
+  },
+  {
+   "id": "nescafe",
+   "nameEn": "Nescafé",
+   "nameAr": "نسكافيه",
+   "category": "HOT",
+   "icon": "coffee",
+   "available": true,
+   "options": {
+    "sugar": [
+     "sada",
+     "reeha",
+     "mazboot",
+     "zeyada"
+    ],
+    "milk": [
+     "none",
+     "normal",
+     "extra"
+    ],
+    "temperature": [
+     "hot"
+    ]
+   }
+  },
+  {
+   "id": "tea",
+   "nameEn": "Tea",
+   "nameAr": "شاي",
+   "category": "HOT",
+   "icon": "tea",
+   "available": true,
+   "options": {
+    "sugar": [
+     "sada",
+     "reeha",
+     "mazboot",
+     "zeyada"
+    ],
+    "temperature": [
+     "hot"
+    ]
+   }
+  },
+  {
+   "id": "green-tea",
+   "nameEn": "Green tea",
+   "nameAr": "شاي أخضر",
+   "category": "HOT",
+   "icon": "tea",
+   "available": true,
+   "options": {
+    "sugar": [
+     "sada",
+     "reeha",
+     "mazboot",
+     "zeyada"
+    ],
+    "temperature": [
+     "hot"
+    ]
+   }
+  },
+  {
+   "id": "mint-tea",
+   "nameEn": "Mint tea",
+   "nameAr": "شاي نعناع",
+   "category": "HOT",
+   "icon": "tea",
+   "available": true,
+   "options": {
+    "sugar": [
+     "sada",
+     "reeha",
+     "mazboot",
+     "zeyada"
+    ],
+    "temperature": [
+     "hot"
+    ]
+   }
+  },
+  {
+   "id": "anise",
+   "nameEn": "Anise",
+   "nameAr": "ينسون",
+   "category": "HOT",
+   "icon": "tea",
+   "available": true,
+   "options": {
+    "sugar": [
+     "sada",
+     "reeha",
+     "mazboot",
+     "zeyada"
+    ],
+    "temperature": [
+     "hot"
+    ]
+   }
+  },
+  {
+   "id": "hibiscus-hot",
+   "nameEn": "Hot hibiscus",
+   "nameAr": "كركديه ساخن",
+   "category": "HOT",
+   "icon": "tea",
+   "available": true,
+   "options": {
+    "sugar": [
+     "sada",
+     "reeha",
+     "mazboot",
+     "zeyada"
+    ],
+    "temperature": [
+     "hot"
+    ]
+   }
+  },
+  {
+   "id": "water",
+   "nameEn": "Water",
+   "nameAr": "ماء",
+   "category": "COLD",
+   "icon": "water",
+   "available": true,
+   "options": {
+    "temperature": [
+     "chilled",
+     "room"
+    ]
+   }
+  },
+  {
+   "id": "hibiscus-cold",
+   "nameEn": "Iced hibiscus",
+   "nameAr": "كركديه بارد",
+   "category": "COLD",
+   "icon": "juice",
+   "available": true,
+   "options": {
+    "sugar": [
+     "sada",
+     "reeha",
+     "mazboot",
+     "zeyada"
+    ],
+    "temperature": [
+     "chilled",
+     "iced"
+    ]
+   }
+  },
+  {
+   "id": "soft-drink",
+   "nameEn": "Soft drink",
+   "nameAr": "مشروب غازي",
+   "category": "COLD",
+   "icon": "juice",
+   "available": true,
+   "options": {
+    "temperature": [
+     "chilled",
+     "iced"
+    ]
+   }
+  }
+ ],
+ "jobs": [
+  {
+   "id": "8438b88c-6b67-4c25-b9f1-58fe969aa2b3",
+   "number": 4,
+   "kind": "MENU",
+   "userId": "mariam",
+   "userName": "Mariam Ali",
+   "areaId": "area-2",
+   "areaNameEn": "Office 202",
+   "areaNameAr": "مكتب ٢٠٢",
+   "floor": 2,
+   "runnerId": null,
+   "runnerName": null,
+   "status": "REQUESTED",
+   "items": [
+    {
+     "menuId": "tea",
+     "nameEn": "Tea",
+     "nameAr": "شاي",
+     "quantity": 1,
+     "options": {
+      "sugar": "light",
+      "milk": "none",
+      "temperature": "hot"
+     }
+    }
+   ],
+   "customText": "A box of tissues too, please.",
+   "note": "Knock quietly; there is a meeting.",
+   "cleaningType": null,
+   "preferredAt": null,
+   "createdAt": "2026-11-21T20:16:44.056Z",
+   "updatedAt": "2026-11-21T20:16:44.056Z",
+   "reason": "",
+   "handoverTo": null,
+   "handoverNote": ""
+  },
+  {
+   "id": "84ebb429-56f9-48c9-b9bd-6854f91470cd",
+   "number": 3,
+   "kind": "CLEANING",
+   "userId": "ahmed",
+   "userName": "Ahmed Hassan",
+   "areaId": "area-1",
+   "areaNameEn": "Office 201",
+   "areaNameAr": "مكتب ٢٠١",
+   "floor": 2,
+   "runnerId": "sara",
+   "runnerName": "Sara",
+   "status": "IN_PROGRESS",
+   "items": [],
+   "customText": "",
+   "note": "Please take care around the cables.",
+   "cleaningType": "TRASH",
+   "preferredAt": null,
+   "createdAt": "2026-11-21T19:46:44.056Z",
+   "updatedAt": "2026-11-21T19:46:44.056Z",
+   "reason": "",
+   "handoverTo": null,
+   "handoverNote": ""
+  },
+  {
+   "id": "611be9da-5d3e-43e3-a352-439fa909378d",
+   "number": 2,
+   "kind": "MENU",
+   "userId": "ahmed",
+   "userName": "Ahmed Hassan",
+   "areaId": "area-1",
+   "areaNameEn": "Office 201",
+   "areaNameAr": "مكتب ٢٠١",
+   "floor": 2,
+   "runnerId": "sara",
+   "runnerName": "Sara",
+   "status": "DELIVERED",
+   "items": [
+    {
+     "menuId": "tea",
+     "nameEn": "Tea",
+     "nameAr": "شاي",
+     "quantity": 1,
+     "options": {
+      "sugar": "light",
+      "milk": "none",
+      "temperature": "hot"
+     }
+    }
+   ],
+   "customText": "",
+   "note": "",
+   "cleaningType": null,
+   "preferredAt": null,
+   "createdAt": "2026-11-21T19:16:44.056Z",
+   "updatedAt": "2026-11-21T19:16:44.056Z",
+   "reason": "",
+   "handoverTo": null,
+   "handoverNote": ""
+  },
+  {
+   "id": "5279b154-4498-43cc-b0cb-048cf0452385",
+   "number": 1,
+   "kind": "CLEANING",
+   "userId": "ahmed",
+   "userName": "Ahmed Hassan",
+   "areaId": "area-1",
+   "areaNameEn": "Office 201",
+   "areaNameAr": "مكتب ٢٠١",
+   "floor": 2,
+   "runnerId": "sara",
+   "runnerName": "Sara",
+   "status": "DONE",
+   "items": [],
+   "customText": "",
+   "note": "Please take care around the cables.",
+   "cleaningType": "FULL",
+   "preferredAt": null,
+   "createdAt": "2026-11-21T18:46:44.056Z",
+   "updatedAt": "2026-11-21T18:46:44.056Z",
+   "reason": "",
+   "handoverTo": null,
+   "handoverNote": ""
+  }
+ ],
+ "cleaningLogs": [
+  {
+   "id": "3ebbabec-0255-4a9e-b9f8-d7d43dd8abda",
+   "areaId": "area-1",
+   "type": "FULL",
+   "cleanedAt": "2026-11-21T18:46:44.056Z",
+   "runnerName": "Sara"
+  }
+ ],
+ "settings": {
+  "officeName": "SkyMax",
+  "serviceMode": "OPEN",
+  "timezone": "Africa/Cairo",
+  "start": "08:00",
+  "end": "17:00",
+  "days": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "serviceOpen": true
+}

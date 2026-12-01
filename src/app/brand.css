@@ -1,0 +1,161 @@
+/* SkyMax reference: Prand/download.svg and the two supplied website screenshots.
+   Orange and gold are sampled from the supplied logo and website button. */
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f6f7fa, #141821);
+  --surface: light-dark(#ffffff, #1e2430);
+  --field: light-dark(#ffffff, #191e28);
+  --field-border: light-dark(#8490a2, #66758c);
+  --text: light-dark(#252b36, #edf1f7);
+  --muted: light-dark(#616a7a, #aeb9c9);
+  --primary: #f89e54;
+  --primary-hover: #ef8e40;
+  --primary-ink: #222631;
+  --accent-gold: #fec55c;
+  --accent-coral: #f26649;
+  --accent-text: light-dark(#974414, #ffb77d);
+  --nav: light-dark(#1c202c, #171b25);
+  --border: light-dark(#e3e6ed, #394457);
+  --soft: light-dark(#eef0f5, #293141);
+  --green: light-dark(#287347, #9de1af);
+  --danger: light-dark(#b13b32, #ffa79e);
+  --focus: light-dark(#a6551d, #ffc187);
+  --warm: light-dark(#fff0df, #3a2c23);
+  --warm-strong: light-dark(#ffecd5, #493025);
+  --warm-border: light-dark(#efd0ad, #684836);
+  --warm-ink: light-dark(#854716, #ffcb9e);
+  --success-bg: light-dark(#ebf2e9, #26392e);
+  --success-ink: light-dark(#376b3c, #a9deb4);
+  --pending-bg: light-dark(#fcf0d6, #3d3222);
+  --pending-ink: light-dark(#815716, #ffda92);
+  --progress-bg: light-dark(#eaf1f5, #283847);
+  --progress-ink: light-dark(#35637a, #afd7ed);
+  --failure-bg: light-dark(#f6e8e4, #402b31);
+  --failure-ink: light-dark(#93433c, #ffb6ae);
+  --drink-outline: light-dark(#725846, #b99578);
+  --drink-steam: light-dark(#a48971, #d1ad90);
+}
+:root[data-theme='light'] { color-scheme: light; }
+:root[data-theme='dark'] { color-scheme: dark; }
+
+body { font-family: 'Montserrat', 'Segoe UI', Tahoma, Arial, sans-serif; }
+:focus-visible { outline-color: var(--focus); }
+.button { color: var(--primary-ink); }
+.secondary-button:hover:not(:disabled) { border-color: var(--accent-text); }
+.text-button, .eyebrow, .item-quantity, .job-number { color: var(--accent-text); }
+.danger-text { color: var(--danger); }
+.company-brand { display: flex; flex-direction: column; align-items: flex-start; gap: 9px; width: 100%; min-width: 0; }
+.company-brand img { display: block; width: 190px; max-width: 100%; height: auto; }
+.company-brand small { color: #c3cad6; font-size: 11px; font-weight: 400; margin: 0; letter-spacing: .05em; }
+.sidebar { background: var(--nav); border-color: #272d3b; padding-top: 28px; }
+.sidebar .brand { margin-bottom: 32px; }
+.sidebar .nav-item { color: #c7cdd9; }
+.sidebar .nav-item:hover:not(:disabled) { background: #ffffff0b; color: #fff; }
+.sidebar .nav-active { background: #f89e541c; color: #ffc187; }
+.sidebar .nav-dot { background: var(--accent-gold); }
+.sidebar-note { border-color: #ffffff18; color: #b4bdcd; }
+.sidebar-note svg { color: var(--accent-gold); }
+.sidebar .version { color: #a0abbe; }
+.topbar { background: var(--surface); }
+.avatar, .large-avatar { background: var(--soft); color: var(--text); border-color: var(--border); }
+.greeting-dot { color: var(--accent-text); }
+.service-pill.closed { background: var(--soft); }
+.service-pill.open { background: var(--success-bg); color: var(--success-ink); border-color: light-dark(#d5e5d5, #415f4c); }
+.notice-banner, .offline-banner, .active-banner { background: var(--warm); color: var(--warm-ink); border-color: var(--warm-border); }
+.category-tabs button { background: var(--surface); }
+.category-tabs button.selected { color: var(--primary-ink); font-weight: 600; }
+.menu-card:hover:not(:disabled) { border-color: var(--primary); box-shadow: 0 4px 15px #f89e5412; }
+.drink-picture { background: light-dark(#fff1e3, #3c2e2b); }
+.menu-card:nth-child(2) .drink-picture { background: light-dark(#eef1e9, #30382f); }
+.menu-card:nth-child(3) .drink-picture { background: light-dark(#f3ede8, #383039); }
+.menu-card:nth-child(4) .drink-picture { background: light-dark(#fff5e8, #3f332b); }
+.menu-card:nth-child(5) .drink-picture { background: light-dark(#eaf2f3, #25373e); }
+.menu-card:nth-child(6) .drink-picture { background: light-dark(#fff1d7, #42372b); }
+.add-circle { background: var(--warm-strong); color: var(--accent-text); }
+.repeat-card { background: var(--surface); }
+.repeat-icon { background: var(--warm); color: var(--accent-text); }
+.other-panel { border-color: var(--warm-border); background: light-dark(#fffaf4, #29231f); }
+.other-icon { color: var(--accent-text); }
+.order-panel { background: var(--surface); }
+.count-pill { background: var(--warm-strong); color: var(--accent-text); }
+.cart-empty { color: var(--drink-outline); }
+.cart-custom strong { color: var(--accent-text); }
+.priority-chip { background: var(--warm-strong); color: var(--warm-ink); }
+.normal-priority { color: var(--progress-ink); background: var(--progress-bg); }
+.view-tabs button.selected { background: var(--warm-strong); color: var(--warm-ink); }
+.view-tabs button span { background: var(--surface); }
+.job-card { background: var(--surface); }
+.job-location svg { color: var(--accent-text); }
+.job-items { background: var(--bg); }
+.job-other strong, .job-note strong { color: var(--warm-ink); }
+.job-note { border-inline-start-color: var(--primary); background: var(--warm); }
+.job-cleaning-title { color: var(--success-ink); }
+.outcome-note { background: var(--warm); color: var(--warm-ink); }
+.handover-note { background: var(--success-bg); color: var(--success-ink); }
+.timeline .step-reached { color: var(--accent-text); }
+.timeline .step-reached i { color: var(--primary-ink); }
+.status { background: var(--soft); color: var(--muted); }
+.status-requested { background: var(--pending-bg); color: var(--pending-ink); }
+.status-accepted, .status-in_progress, .status-on_the_way { background: var(--progress-bg); color: var(--progress-ink); }
+.status-delivered, .status-done { background: var(--success-bg); color: var(--success-ink); }
+.status-partial { background: var(--warm); color: var(--warm-ink); }
+.status-unable, .status-cancelled { background: var(--failure-bg); color: var(--failure-ink); }
+.empty-state { background: var(--surface); color: var(--muted); }
+.clean-history { background: var(--surface); }
+.clean-area-card { background: var(--success-bg); border-color: light-dark(#dde1d0, #415f4c); }
+.clean-area-icon { color: var(--success-ink); background: light-dark(#dfe5d2, #334d3d); }
+.clean-area-card .eyebrow, .clean-area-card p, .full-clean-summary > span, .full-clean-summary small { color: var(--success-ink); }
+.full-clean-summary { border-color: light-dark(#d4dac6, #415f4c); }
+.clean-history-row > span { background: var(--success-bg); }
+.staff-alerts { background: var(--soft); }
+.profile-card, .profile-pin, .admin-panel, .admin-stats > div { background: var(--surface); }
+.admin-stats > div, .area-card svg { color: var(--accent-text); }
+.small-drink-icon { background: var(--warm); color: var(--accent-text); }
+.availability-toggle i { background: light-dark(#d8d1c7, #66748a); }
+.toggle-on i { background: light-dark(#66834e, #408559); }
+th { background: var(--bg); }
+.modal { background: var(--surface); border-color: var(--border); box-shadow: 0 20px 80px light-dark(#151c3333, #0008); }
+.modal::backdrop { background: light-dark(#151c3380, #080a11ba); }
+.dialog-drink-art { background: var(--warm); }
+.option-chips label.selected { color: var(--warm-ink); border-color: var(--accent-text); background: var(--warm); }
+.option-chips label:has(input:focus-visible) { outline-color: var(--focus); }
+.quantity-control button { color: var(--accent-text); }
+.login-story { background: linear-gradient(150deg, #1c202c 0%, #243747 100%); }
+.login-story .brand { width: 300px; max-width: 100%; }
+.login-story .company-brand img { width: 289px; }
+.login-intro h1 { color: #fff; font-weight: 500; }
+.login-intro .eyebrow { color: var(--accent-gold); }
+.login-intro > p { color: #d2d7e0; }
+.login-story > small { color: #b9c3d1; }
+.login-art { max-width: 440px; margin-top: 12px; background: var(--warm); border-radius: 20px; border: 1px solid #ffffff1a; }
+.art-leaf { color: #a56629; }
+.demo-panel strong { color: var(--accent-text); }
+.demo-buttons button { background: var(--surface); }
+.loading-brand { width: 74px; height: 74px; background: var(--nav); border-radius: 19px; display: flex; align-items: center; justify-content: center; }
+.mobile-company-mark { display: none; }
+@media (max-width: 1000px) {
+  .sidebar .brand { padding-inline: 5px; }
+  .company-brand small { font-size: 10px; letter-spacing: 0; }
+}
+@media (max-width: 700px) {
+  .mobile-nav { background: var(--surface); }
+  .mobile-nav .nav-active, .mobile-nav .nav-active:hover:not(:disabled) { background: var(--warm-strong); color: var(--warm-ink); }
+  .mobile-nav .mode-switch { color: var(--accent-text); }
+  .mobile-company-mark { display: block; width: 25px; height: 40px; object-fit: contain; margin-inline-end: 3px; }
+  .location > svg { display: none; }
+  .login-story .brand { width: 150px; }
+  .login-story .company-brand img { width: 150px; }
+  .login-story .company-brand small { font-size: 10px; }
+  .main-content .button, .mobile-review { color: var(--primary-ink); }
+}
+/* Present only in the separate static manager review build. */
+.review-banner { position: sticky; top: 0; z-index: 35; min-height: 52px; padding: 10px 22px; display: flex; gap: 16px; align-items: center; justify-content: space-between; background: var(--warm); color: var(--warm-ink); border-bottom: 1px solid var(--warm-border); font-size: 12px; }
+.review-banner p { margin: 0; }
+.review-banner button { flex-shrink: 0; background: var(--surface); color: var(--warm-ink); padding: 7px 12px; border: 1px solid var(--warm-border); border-radius: 8px; font: inherit; cursor: pointer; }
+.review-banner [role='alert'] { display: block; color: var(--danger); }
+.review-ar { display: none; }
+html[dir='rtl'] .review-en { display: none; }
+html[dir='rtl'] .review-ar { display: inline; }
+body:has(.review-banner) .sidebar { inset-block-start: 52px; }
+body:has(.review-banner) .login-page, body:has(.review-banner) .loading-page, body:has(.review-banner) .app-shell { min-height: calc(100vh - 52px); }
+@media (max-width: 700px) { .review-banner { position: relative; padding: 9px 15px; font-size: 11px; } }

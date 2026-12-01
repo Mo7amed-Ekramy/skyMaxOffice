@@ -1,0 +1,16 @@
+services:
+  office:
+    build: .
+    container_name: skymax-office
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    volumes:
+      # The whole database is the SQLite file inside this folder.
+      - ./data:/app/data
+    environment:
+      # Optional: phone push alerts for staff (leave empty to disable).
+      OFFICE_PUSH_PUBLIC_KEY: ""
+      OFFICE_PUSH_PRIVATE_KEY: ""
+      # Never enable these in production:
+      # NEXT_PUBLIC_REVIEW_MODE / OFFICE_DEMO_SEED must stay unset.

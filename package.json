@@ -1,0 +1,32 @@
+{
+  "name": "office-service-desk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1",
+    "typecheck": "next typegen && tsc --noEmit"
+  },
+  "dependencies": {
+    "lucide-react": "0.462.0",
+    "next": "16.4.6",
+    "pg": "^8.23.1",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "web-push": "4.0.0"
+  },
+  "devDependencies": {
+    "@e965/xlsx": "0.20.3",
+    "@types/node": "https://registry.npmjs.org/@types/node/-/node-22.16.5.tgz",
+    "@types/pg": "^8.23.1",
+    "@types/react": "https://registry.npmjs.org/@types/react/-/react-19.2.18.tgz",
+    "@types/react-dom": "https://registry.npmjs.org/@types/react-dom/-/react-dom-19.2.4.tgz",
+    "@types/web-push": "3.6.4",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}

@@ -1,0 +1,16 @@
+node_modules/
+.next/
+data/
+*.sqlite
+*.sqlite-*
+temporary-pins.csv
+RawData/
+.local-cache/
+.env*
+!.env.example
+test-results/
+*.tsbuildinfo
+release/
+
+.vercel
+.env*

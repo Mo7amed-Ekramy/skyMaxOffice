@@ -1,0 +1,14 @@
+{
+  "id": "/",
+  "name": "SkyMax Office Services",
+  "short_name": "SkyMax Office",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#faf7f2",
+  "theme_color": "#191613",
+  "icons": [
+    { "src": "/brand/office-icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/brand/office-icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
